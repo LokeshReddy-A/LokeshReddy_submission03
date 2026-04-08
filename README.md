@@ -26,7 +26,8 @@ A basic FastAPI application with SQLAlchemy ORM integration for database operati
 
 2. Configure your database in `.env`:
    ```
-   DATABASE_URL=sqlite:///./test.db
+   DATABASE_URL=postgresql://YOURUSERNAME:YOURPASSWORD@localhost:5432/productsdb
+
    ```
 
 3. Run the server:
